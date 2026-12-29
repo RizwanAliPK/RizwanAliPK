@@ -25,8 +25,8 @@ I build practical **web tools and automation** that turn repetitive work into si
 
 I'm actively learning in public and contributing to open source, including:
 
-- [firecrawl](https://github.com/b77619246-netizen/firecrawl) — web scraping and data extraction for AI applications
-- [spring-check](https://github.com/b77619246-netizen/spring-check) — dependency vulnerability checking for Spring Boot applications
+- [firecrawl](https://github.com/RizwanAliPK/firecrawl) — web scraping and data extraction for AI applications
+- [spring-check](https://github.com/RizwanAliPK/spring-check) — dependency vulnerability checking for Spring Boot applications
 
 ## 💼 Currently
 
@@ -37,7 +37,7 @@ I'm actively learning in public and contributing to open source, including:
 
 ## 📫 Connect
 
-- GitHub: [@b77619246-netizen](https://github.com/b77619246-netizen)
+- GitHub: [@RizwanAliPK](https://github.com/RizwanAliPK)
 - 📍 Location: Pakistan
 - ✅ Open to new opportunities
 
